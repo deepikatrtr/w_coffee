@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W.Coffee Kitchen & Patisseries | Premium Garden Cafe in Mysuru</title>
+  <meta name="description" content="Experience premium specialty coffee, artisan pastas, fresh sandwiches, and scrumptious patisserie at W.Coffee Mysuru. Enjoy our peaceful, green open-air ambiance.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="ref-theme">
+
+  <!-- Splash Screen Loader Overlay -->
+  <div id="splash-screen" class="splash-screen">
+    <div class="splash-content">
+      <div class="splash-logo-wrapper">
+        <span class="splash-logo">W</span>
+      </div>
+      <h1 class="splash-text">W.Coffee</h1>
+      <p class="splash-subtext">Kitchen & Patisseries</p>
+    </div>
+  </div>
+
+  <!-- Header & Navigation (Overlay inside Hero) -->
+  <header class="main-header transparent-header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <span class="logo-badge">W</span>
+        <span class="logo-text">W.Coffee</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">Our Story</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#reserve" class="nav-link">Location</a>
+        <a href="#reserve" class="btn btn-outline btn-sm">Reserve Table</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-toggle" aria-label="Toggle Navigation">
+        <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12" class="line-mid"></line>
+          <line x1="3" y1="6" x2="21" y2="6" class="line-top"></line>
+          <line x1="3" y1="18" x2="21" y2="18" class="line-bot"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Sidebar -->
+  <div class="mobile-sidebar">
+    <nav class="mobile-nav">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">Our Story</a>
+      <a href="#menu" class="mobile-link">Menu</a>
+      <a href="#reviews" class="mobile-link">Reviews</a>
+      <a href="#reserve" class="mobile-link">Location</a>
+      <a href="#reserve" class="btn btn-coral btn-block">Reserve Table</a>
+    </nav>
+  </div>
+  <div class="sidebar-overlay"></div>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section reference-hero" style="background-image: linear-gradient(to bottom, rgba(17, 13, 11, 0.7), rgba(17, 13, 11, 0.85)), url('/images/hero_ambiance.png');">
+    <div class="hero-content">
+      <!-- Location Badge -->
+      <div class="location-badge">
+        <span>Yadavagiri • Mysuru • Est. 2024</span>
+      </div>
+      
+      <h1 class="hero-title">Where every cup<br>tells a story</h1>
+      <p class="hero-lead">Specialty coffee, handmade pastries, and a tranquil open-air garden next to CFTRI campus that feels like home. Come as you are — stay as long as you like.</p>
+      
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-coral btn-lg">Explore Menu <span class="arrow-up-right">↗</span></a>
+      </div>
+
+      <!-- Social Media Floating Panel -->
+      <div class="social-floating-panel">
+        <a href="https://wa.me/918970974395" target="_blank" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c4.53 0 8.23 3.7 8.23 8.24 0 2.2-1.07 4.27-2.93 5.53l-.47.32.7 2.61-2.67-.7-.45.27a8.217 8.217 0 0 1-4.41 1.27c-4.54 0-8.24-3.7-8.24-8.24 0-2.2 1.07-4.27 2.93-5.54l.47-.31-.7-2.62 2.68.7.45-.27c1.32-.78 2.82-1.21 4.39-1.21z"/></svg>
+        </a>
+        <a href="#" aria-label="X">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights Bar -->
+  <section class="highlights-bar">
+    <div class="highlights-container">
+      <div class="highlight-item">
+        <span class="highlight-icon">
+          <svg class="highlight-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="3" width="15" height="13" rx="2" ry="2"/>
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+            <circle cx="5.5" cy="18.5" r="2.5"/>
+            <circle cx="18.5" cy="18.5" r="2.5"/>
+          </svg>
+        </span>
+        <span class="highlight-text">Fresh Delivery</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">
+          <svg class="highlight-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+            <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+            <line x1="6" y1="2" x2="6" y2="4"/>
+            <line x1="10" y1="2" x2="10" y2="4"/>
+            <line x1="14" y1="2" x2="14" y2="4"/>
+          </svg>
+        </span>
+        <span class="highlight-text">Premium Beans</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">
+          <svg class="highlight-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="5" width="20" height="14" rx="2" ry="2"/>
+            <line x1="2" y1="10" x2="22" y2="10"/>
+            <line x1="6" y1="15" x2="10" y2="15"/>
+          </svg>
+        </span>
+        <span class="highlight-text">UPI & Card</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">
+          <svg class="highlight-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+            <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+            <line x1="12" y1="20" x2="12.01" y2="20" stroke-width="2"/>
+          </svg>
+        </span>
+        <span class="highlight-text">Free WiFi</span>
+      </div>
+      <div class="highlight-item">
+        <span class="highlight-icon">
+          <svg class="highlight-svg" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </span>
+        <span class="highlight-text">4.2 Rating</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Find & Get What You Love Section -->
+  <section id="about" class="categories-section reveal">
+    <div class="container text-center">
+      <h2 class="ref-title">Find & Get<br>What You Love</h2>
+      
+      <div class="category-cards-grid">
+        <!-- Card 1 -->
+        <a href="#menu" class="category-card" data-filter="coffees">
+          <div class="category-image-wrapper">
+            <img src="/images/specialty_coffee.png" alt="Coffee category">
+          </div>
+          <span class="category-name">Coffee</span>
+        </a>
+        
+        <!-- Card 2 -->
+        <a href="#menu" class="category-card" data-filter="coffees">
+          <div class="category-image-wrapper">
+            <img src="/images/hero_ambiance.png" alt="Cold Drinks category">
+          </div>
+          <span class="category-name">Cold Drinks</span>
+        </a>
+        
+        <!-- Card 3 -->
+        <a href="#menu" class="category-card" data-filter="patisserie">
+          <div class="category-image-wrapper">
+            <img src="/images/decadent_dessert.png" alt="Pastries category">
+          </div>
+          <span class="category-name">Pastries</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Block Section -->
+  <section class="stats-section reveal-3d">
+    <div class="container">
+      <div class="stats-card-container dark-stats-panel">
+        <div class="stat-col">
+          <h3 class="stat-number">Lush</h3>
+          <p class="stat-title">Garden Oasis</p>
+          <p class="stat-desc">A peaceful, green, open-air sanctuary tucked away from the city's hustle next to CFTRI.</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-col">
+          <h3 class="stat-number">100%</h3>
+          <p class="stat-title">Artisan Kitchen</p>
+          <p class="stat-desc">Handcrafted pastas, fresh sandwiches, wood-fired pizzas, and scrumptious patisserie baked daily.</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-col">
+          <h3 class="stat-number">Rich</h3>
+          <p class="stat-title">Specialty Brews</p>
+          <p class="stat-desc">From traditional Mysuru filter coffee to expertly pulled signature iced lattes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Brewing Craft Section -->
+  <section class="craft-section reveal">
+    <div class="container grid-2">
+      <!-- Left: Craft Description -->
+      <div class="craft-content-container">
+        <span class="section-tag">Our Brewing Philosophy</span>
+        <h2 class="ref-title text-left">The Art of<br>Specialty Coffee</h2>
+        <p class="craft-lead">We source 100% Specialty Arabica beans directly from award-winning single estates in Chikmagalur and Baba Budangiri. Every batch is meticulously custom-roasted to bring out its distinctive flavor profile.</p>
+        
+        <div class="craft-methods-list">
+          <div class="craft-method-item">
+            <div class="craft-method-num">01</div>
+            <div>
+              <h4>V60 Pour Over</h4>
+              <p>A clean, manual filter brew highlighting the delicate, bright notes of floral, citrus, and berry profiles.</p>
+            </div>
+          </div>
+          <div class="craft-method-item">
+            <div class="craft-method-num">02</div>
+            <div>
+              <h4>16-Hour Cold Brew</h4>
+              <p>Slow-steeped in cold spring water, producing an incredibly smooth, low-acid iced coffee rich in dark chocolate and caramel notes.</p>
+            </div>
+          </div>
+          <div class="craft-method-item">
+            <div class="craft-method-num">03</div>
+            <div>
+              <h4>Artisan Espresso Bar</h4>
+              <p>Sweet, dense, and perfectly balanced espresso shots pulled on our custom-calibrated Italian machinery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Right: Craft Image Showcase -->
+      <div class="craft-image-container">
+        <div class="craft-image-frame">
+          <img src="/images/specialty_coffee.png" alt="Coffee Brewing Craft" class="craft-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Browse Our Menu Section -->
+  <section id="menu" class="menu-section ref-menu-bg reveal">
+    <div class="container text-center">
+      <h2 class="ref-title">Browse our menu</h2>
+      <p class="ref-subtitle">Every cup, every bite — crafted fresh with ingredients you can taste and trust.</p>
+
+      <!-- Category Filter Tabs -->
+      <div class="menu-tabs ref-tabs">
+        <button class="tab-btn active" data-category="all">All Items</button>
+        <button class="tab-btn" data-category="coffees">Coffee Bar</button>
+        <button class="tab-btn" data-category="mains">Savory Kitchen</button>
+        <button class="tab-btn" data-category="patisserie">Pastry & Dessert</button>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid ref-menu-grid">
+        <!-- Item 1: Latte -->
+        <div class="menu-card ref-menu-card" data-category="coffees">
+          <div class="menu-image-container">
+            <img src="/images/specialty_coffee.png" alt="Signature Latte" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Signature Latte</h3>
+            <p class="menu-desc">Our house espresso with velvety steamed milk and a hint of vanilla bean. Perfectly balanced.</p>
+            <div class="price-badge">₹210</div>
+          </div>
+        </div>
+
+        <!-- Item 2: Passion Fruit Iced Tea -->
+        <div class="menu-card ref-menu-card" data-category="coffees">
+          <div class="menu-image-container">
+            <img src="/images/iced_tea.png" alt="Passion Fruit Iced Tea" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Passion Fruit Iced Tea</h3>
+            <p class="menu-desc">Slow-steeped organic black tea infused with sweet, tropical passion fruit pulp, fresh mint leaves, and served over crushed ice.</p>
+            <div class="price-badge">₹190</div>
+          </div>
+        </div>
+
+        <!-- Item 3: Brownie -->
+        <div class="menu-card ref-menu-card" data-category="patisserie">
+          <div class="menu-image-container">
+            <img src="/images/decadent_dessert.png" alt="Decadent Fudge Brownie" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Decadent Fudge Brownie</h3>
+            <p class="menu-desc">Warm chocolate fudge brownie, topped with a glossy, rich dark chocolate ganache, served with ice cream.</p>
+            <div class="price-badge">₹240</div>
+          </div>
+        </div>
+
+        <!-- Item 4: Alfredo Pasta -->
+        <div class="menu-card ref-menu-card" data-category="mains">
+          <div class="menu-image-container">
+            <img src="/images/artisan_pasta.png" alt="Creamy Alfredo Pasta" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Creamy Alfredo Pasta</h3>
+            <p class="menu-desc">Penne pasta tossed in our chef's signature rich parmesan cream sauce, flavored with garlic and mushrooms.</p>
+            <div class="price-badge">₹320</div>
+          </div>
+        </div>
+
+        <!-- Item 5: Paneer Sandwich -->
+        <div class="menu-card ref-menu-card" data-category="mains">
+          <div class="menu-image-container">
+            <img src="/images/peri_peri_sandwich.png" alt="Peri Peri Paneer Sandwich" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Peri Peri Paneer Sandwich</h3>
+            <p class="menu-desc">Spiced, succulent paneer cubes layered in grilled sourdough bread, house peri-peri sauce, and crisp peppers.</p>
+            <div class="price-badge">₹280</div>
+          </div>
+        </div>
+
+        <!-- Item 6: French Fries -->
+        <div class="menu-card ref-menu-card" data-category="mains">
+          <div class="menu-image-container">
+            <img src="/images/peri_peri_fries.png" alt="Peri Peri French Fries" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Peri Peri French Fries</h3>
+            <p class="menu-desc">Crispy golden fries tossed in our fiery house peri-peri seasoning dust, served with garlic herb aioli.</p>
+            <div class="price-badge">₹180</div>
+          </div>
+        </div>
+
+        <!-- Item 7: Filter Coffee -->
+        <div class="menu-card ref-menu-card" data-category="coffees">
+          <div class="menu-image-container">
+            <img src="/images/specialty_coffee.png" alt="Mysuru Filter Coffee" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Mysuru Filter Coffee</h3>
+            <p class="menu-desc">Traditional chicory blend slow-dripped in brass filters, whipped with frothy, bubbling organic milk.</p>
+            <div class="price-badge">₹140</div>
+          </div>
+        </div>
+
+        <!-- Item 8: Classic Tiramisu -->
+        <div class="menu-card ref-menu-card" data-category="patisserie">
+          <div class="menu-image-container">
+            <img src="/images/decadent_dessert.png" alt="Classic Tiramisu" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Classic Tiramisu</h3>
+            <p class="menu-desc">Espresso-soaked ladyfingers layered with fluffy mascarpone cream and heavily dusted with dark cocoa.</p>
+            <div class="price-badge">₹260</div>
+          </div>
+        </div>
+
+        <!-- Item 9: Garden Pizza -->
+        <div class="menu-card ref-menu-card" data-category="mains">
+          <div class="menu-image-container">
+            <img src="/images/garden_pizza.png" alt="Wood-Fired Garden Pizza" class="menu-img">
+          </div>
+          <div class="menu-card-body">
+            <h3>Wood-Fired Garden Pizza</h3>
+            <p class="menu-desc">Thin crust spread with slow-cooked San Marzano tomato sauce, fresh mozzarella, and roasted farm veggies.</p>
+            <div class="price-badge">₹380</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-bottom-actions">
+        <a href="#reserve" class="btn btn-coral btn-lg">Explore All Menus</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Reviews Section -->
+  <section id="reviews" class="reviews-section ref-reviews-bg reveal">
+    <div class="container">
+      <div class="reviews-header text-center">
+        <h2 class="ref-title">What Our Guests Say</h2>
+        <div class="google-rating-summary">
+          <span class="rating-number">4.2</span>
+          <span class="rating-stars">★★★★★</span>
+          <span class="rating-count">Based on 131 Google Reviews</span>
+          <span id="status-badge" class="badge-loading header-status-badge">Checking status...</span>
+        </div>
+      </div>
+
+      <!-- Testimonials Slider Wrapper -->
+      <div class="testimonials-slider-container">
+        <div class="testimonials-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-card glass-card active">
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">ND</div>
+              <div>
+                <h4>Nishma Dinesh</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"The place had a nice vibe, the service was good, and the food was tasty. The coffee was rich, fresh, and perfectly brewed, while the pizza was absolutely delicious with great flavors."</p>
+            <span class="review-date">Google Review • 2 months ago</span>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-card glass-card">
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">DD</div>
+              <div>
+                <h4>Dhanush Devaiah</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"They serve delicious pastas, sandwiches and scrumptious desserts. The coffee tasted exceptional—rich, flavorful, and truly satisfying, making you want to have more."</p>
+            <span class="review-date">Google Review • 2 months ago</span>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-card glass-card">
+            <div class="reviewer-meta">
+              <div class="reviewer-avatar">SN</div>
+              <div>
+                <h4>Sahana Nair</h4>
+                <div class="stars">★★★★★</div>
+              </div>
+            </div>
+            <p class="review-text">"Excellent staffs service & and very friendly, coffee and the foods are delicious, best place to chill out."</p>
+            <span class="review-date">Google Review • 2 months ago</span>
+          </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn prev-btn" aria-label="Previous Review">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+          </div>
+          <button class="slider-btn next-btn" aria-label="Next Review">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reserve" class="reserve-section ref-reserve-bg reveal-3d">
+    <div class="container grid-2">
+      <!-- Left: Reservation Form -->
+      <div class="reservation-form-container glass-card ref-reserve-card">
+        <div id="booking-form-wrapper">
+          <h2 class="ref-title text-left">Join Us at the Garden Table</h2>
+          <p class="reservation-lead">Secure your spot in our serene open-air courtyard. Whether it's a slow filter coffee morning or an evening sharing wood-fired delicacies, we'd love to host you.</p>
+          
+          <form id="booking-form" class="booking-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-name">Full Name</label>
+                <input type="text" id="booking-name" required placeholder="Your Name">
+              </div>
+              <div class="form-group">
+                <label for="booking-phone">Contact Number</label>
+                <input type="tel" id="booking-phone" required placeholder="Your phone number">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-guests">Guests Count</label>
+                <select id="booking-guests" required>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="5">5 Guests</option>
+                  <option value="6">6+ Guests</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="booking-date">Select Date</label>
+                <input type="date" id="booking-date" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="booking-time">Preferred Time</label>
+              <select id="booking-time" required>
+                <option value="09:00">9:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="15:00">3:00 PM</option>
+                <option value="17:00">5:00 PM</option>
+                <option value="19:00">7:00 PM</option>
+                <option value="21:00">9:00 PM</option>
+              </select>
+            </div>
+            
+            <button type="submit" class="btn btn-coral btn-block">Book Table</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Right: Location Details & Embedded Map -->
+      <div class="contact-details-container ref-contact">
+        <h2 class="ref-title text-left">Visit Our Sanctuary</h2>
+        <p class="contact-lead">Nestled in the quiet, green lanes of Yadavagiri, right beside the CFTRI Campus. Come for the coffee, stay for the peace.</p>
+
+        <div class="contact-cards-stack">
+          <div class="contact-info-card glass-card ref-info-card">
+            <span class="contact-icon">
+              <svg class="contact-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <div>
+              <h4>The Address</h4>
+              <p>Vinoba Rd, next to CFTRI Campus, Yadavagiri, Mysuru, Karnataka 570005</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card glass-card ref-info-card">
+            <span class="contact-icon">
+              <svg class="contact-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <div>
+              <h4>Phone & Email</h4>
+              <p>Call: 089709 74395 | Email: contact@wcoffee.in</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card glass-card ref-info-card">
+            <span class="contact-icon">
+              <svg class="contact-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </span>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Mon - Sun: 9:00 AM – 10:30 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embedded Map Iframe -->
+        <div class="map-iframe-container glass-card">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1d3897.6329437295843!2d76.63473187584594!3d12.316828528828063!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf7b1bf762ef4f%3A0xe4066060c5a24dfb!2sW.Coffee%20Kitchen%20%26%20Patisseries!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+            width="100%" 
+            height="200" 
+            style="border:0; border-radius: 8px; filter: grayscale(0.1) contrast(1.05);" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="main-footer ref-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-badge">W</span>
+            <span class="logo-text">W.Coffee</span>
+          </a>
+          <p>Crafting specialty espresso blends and culinary memories in a tranquil green pocket of Yadavgiri, Mysuru.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Partner Sites</h4>
+          <ul>
+            <li><a href="https://www.eazydiner.com/mysuru/w-coffee-kitchen-patisseries-yadavgiri-mysuru-954848" target="_blank" rel="noopener">EazyDiner Reservations</a></li>
+            <li><a href="https://www.zomato.com/mysore/w-coffee-kitchen-patisseries-yadavgiri" target="_blank" rel="noopener">Zomato Orders</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 W.Coffee Kitchen & Patisseries. All rights reserved. Created in partnership with Antigravity.</p>
+        <p class="footer-landmark">Adjacent to CFTRI Campus, Yadavgiri, Mysuru.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
